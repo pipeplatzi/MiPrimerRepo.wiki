@@ -1,4 +1,4 @@
-## Explorador de Secciones.
+## Secciones
 
 Aquí está el acceso directo a todas las acciones principales.
 
